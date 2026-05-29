@@ -1,0 +1,27 @@
+# Build artifacts
+aco_tsp
+aco_tsp.exe
+aco_debug
+aco_debug.exe
+aco_noomp
+aco_noomp.exe
+aco_O1
+aco_O1.exe
+*.o
+*.obj
+
+# Data files (too large for repo; download via script in CLAUDE.md)
+data/
+
+# IDE / editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Claude Code local settings
+.claude/
+
+# OS artifacts
+Thumbs.db
+.DS_Store

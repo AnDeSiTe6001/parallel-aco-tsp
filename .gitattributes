@@ -1,0 +1,7 @@
+# Normalise line endings to LF in the repo; checkout converts per-platform
+* text=auto eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+Makefile text eol=lf
